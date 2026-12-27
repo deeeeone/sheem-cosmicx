@@ -1,0 +1,19 @@
+{
+  "id": "com.deeeeone.cosmicx",
+  "name": "CosmicX",
+  "description": "Play lossless tracks via CosmicX (Apple Music ALAC), matched by Deezer track",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "entry": "worker.js",
+  "does": [
+    "stream"
+  ],
+  "hosts": [
+    "music.youtube.com",
+    "www.youtube.com",
+    "api.cosmicx.fun",
+    "api.deezer.com"
+  ],
+  "settings": [],
+  "resources": []
+}
